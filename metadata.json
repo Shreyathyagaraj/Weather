@@ -1,0 +1,7 @@
+{
+  "name": "SkyGlass Weather & AI",
+  "description": "A sophisticated glass-morphic weather application featuring real-time data from Weatherstack and AI-powered weather insights from Gemini.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
